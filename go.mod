@@ -2,4 +2,4 @@ module github.com/credentials-one/credentials/plugins/docker
 
 go 1.22
 
-require github.com/credentials-one/credentials/sdks/go v1.0.0
+require github.com/credentials-one/credentials/sdks/go v1.0.9
